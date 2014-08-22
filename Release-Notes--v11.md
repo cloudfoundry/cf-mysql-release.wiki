@@ -1,6 +1,6 @@
 v11 of cf-mysql-release was released on August 22nd, 2014. 
 
-## Release Highlights
+## Highlights
 
 - Support added for syslog streaming; syslog consumer location is configurable. 
 - Admin now manages instance capacity using only persistent disk allocated to mysql nodes; available instance capacity is determined dynamically based on a safe estimate of headroom for system requirements and reserved resources for provisioned instances.
@@ -14,8 +14,11 @@ v11 of cf-mysql-release was released on August 22nd, 2014.
 
 ## Manifest Changes
 
-- Removed unused property `jobs.mysql.properties.persistent_disk`; the functional property is `jobs.mysql.persistent_disk`.
-- Added new property `jobs.cf-mysql-broker.properties.max_user_connections_default`; defaults to 40.
-- Added support for property `jobs.cf-mysql-broker.properties.services.[*].plans.[*].max_user_connections`; defaults to value of `max_user_connections_default`.
+- Removed unused property `jobs.mysql.properties.persistent_disk`; the required property is `jobs.mysql.persistent_disk`.
+- Added optional property `jobs.cf-mysql-broker.properties.max_user_connections_default`; defaults to 40.
+- Added optional property `jobs.cf-mysql-broker.properties.services.[*].plans.[*].max_user_connections`; defaults to value of `max_user_connections_default`.
 
-## Known Limitations
+## Known Issues
+
+- Data written to node 0 while mysql_upgrade is running and replication is disabled may not be replicated. Expected to be fixed with MariaDB Galera Cluster 10.0.13.
+- While node 0 is in donor mode (syncing to a new or restored node), data may be written which not be replicated. Expected to be fixed with MariaDB Galera Cluster 10.0.13.
