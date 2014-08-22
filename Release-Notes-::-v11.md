@@ -2,9 +2,9 @@ v11 of cf-mysql-release was released on August 22nd, 2014.
 
 ### Highlights
 
-- Replication is disabled during run of mysql_upgrade.sh, fixing a bug that could caused errors when the upgrade was replicated.
-- Default stemcell is now Trusty go_agent 2682.
 - Catalog supports concurrent connection quotas being set per plan; when a concurrent connection quota is not set for a plan, a default is used.
+- Default stemcell is now Trusty go_agent 2682.
+- Replication is disabled during run of mysql_upgrade.sh, fixing a bug that could caused errors when the upgrade was replicated.
 - The hostname included in bind credentials by the broker is now configurable, supporting external DNS or load balancing across multiple HAProxy instances (horizontal scaling of HAProxy tier coming in a future release). Defaults to the internal IP of the current single HAProxy instance, or mysql node 0 when HAProxy is not deployed.
 - mysql node 0 will attempt to rejoin an existing cluster before bootstrapping.
 - Timestamps have been added to logs for Monit start processes.
