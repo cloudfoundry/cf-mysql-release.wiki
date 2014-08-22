@@ -1,7 +1,6 @@
-## Release Notes
 v11 of cf-mysql-release was released on August 22nd, 2014. 
 
-### Release Highlights
+## Release Highlights
 
 - Support added for syslog streaming; syslog consumer location is configurable. 
 - Admin now manages instance capacity using only persistent disk allocated to mysql nodes; available instance capacity is determined dynamically based on a safe estimate of headroom for system requirements and reserved resources for provisioned instances.
@@ -13,10 +12,10 @@ v11 of cf-mysql-release was released on August 22nd, 2014.
 - mysql node 0 will attempt to rejoin an existing cluster before bootstrapping.
 - Timestamps have been added to logs for Monit start processes.
 
-### Manifest Changes
+## Manifest Changes
 
 - Removed unused persistent_disk property under jobs.mysql.properties
 - New property max_user_connections under each plan under jobs.cf-mysql-broker.properties.services.[*].plans
 - New property max_user_connections_default under jobs.cf-mysql-broker.properties
 
-### Known Limitations
+## Known Limitations
