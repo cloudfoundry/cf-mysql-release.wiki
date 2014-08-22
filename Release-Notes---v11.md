@@ -14,7 +14,7 @@ v11 of cf-mysql-release was released on August 22nd, 2014.
 
 ## Manifest Changes
 
-- Removed unused persistent_disk property under jobs.mysql.properties
+- Removed unused `persistent_disk` property under `jobs.mysql.properties`
 - New property max_user_connections under each plan under jobs.cf-mysql-broker.properties.services.[*].plans
 - New property max_user_connections_default under jobs.cf-mysql-broker.properties
 
