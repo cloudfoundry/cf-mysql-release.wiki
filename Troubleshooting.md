@@ -4,6 +4,6 @@
 
 [[Galera Cluster Behavior]]
 
-[[MariaDB Galera Cluster Configuration Settings]]
+[[MariaDB Galera Cluster Settings]]
 
 [[Recovering from Issues with Persistent Disk]]
