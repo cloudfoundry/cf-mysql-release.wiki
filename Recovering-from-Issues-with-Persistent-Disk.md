@@ -18,7 +18,7 @@ Note:
 
 ## Recovery
 
-The first thing to is determine the state of the Galera cluster; see [Determining Cluster State](cluster-state.html.md).
+The first thing to is determine the state of the Galera cluster; see [[Determining Cluster State]].
 
 If clustering is intact (no network partitions) and most of the nodes are functioning normally, an administrator only needs to recover the persistent disk for the node with disk issues. When the node with the detached or lost disk is recovered, it should successfully rejoin the cluster and Galera's replication should bring the node up-to-date. See [When all nodes are still in the primary component](#cluster-intact) below for recovery instructions.
 
