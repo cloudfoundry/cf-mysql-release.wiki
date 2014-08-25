@@ -4,12 +4,4 @@
 
 ## More Info
 
-[[Bootstrapping a Galera Cluster]]
-
-[[Determining Cluster State]]
-
-[[Galera Cluster Behavior]]
-
-[[MariaDB Galera Cluster Settings]]
-
-[[Recovering from Issues with Persistent Disk]]
+[Docs] (https://github.com/cloudfoundry/cf-mysql-release/tree/master/docs)
