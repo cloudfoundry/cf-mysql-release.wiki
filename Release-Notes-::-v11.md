@@ -14,8 +14,3 @@ v11 of cf-mysql-release was released on August 22nd, 2014.
 - Removed unused property `jobs.mysql.properties.persistent_disk`; the required property is `jobs.mysql.persistent_disk`.
 - Added optional property `jobs.cf-mysql-broker.properties.max_user_connections_default`; defaults to 40.
 - Added optional property `jobs.cf-mysql-broker.properties.services.[*].plans.[*].max_user_connections`; defaults to value of `max_user_connections_default`.
-
-### Known Issues
-
-- Data written to node 0 while mysql_upgrade is running and replication is disabled may not be replicated. Expected to be fixed with MariaDB Galera Cluster 10.0.13.
-- While node 0 is in donor mode (syncing to a new or restored node), data may be written which not be replicated. Expected to be fixed with MariaDB Galera Cluster 10.0.13.
