@@ -1,1 +1,1 @@
-Currently no major known issues
+Currently no significant known issues
