@@ -1,4 +1,4 @@
-###Scaling
+###Scaling the Cluster
 September 23, 2014 - We've seen issues with scaling the cluster up (adding nodes to the cluster). We're currently refactoring the start scripts to fix this.
 
 ###MyISAM Tables
