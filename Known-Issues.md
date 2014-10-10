@@ -1,5 +1,5 @@
-###Scaling the Cluster
-September 23, 2014 - We've seen issues with scaling the cluster up (adding nodes to the cluster). We're currently refactoring the start scripts to fix this.
+###Open Connections subject to timeouts on network partition
+If a Cluster node is partitioned from other nodes it enters a state called "Non-primary component". Client connections are not severed in this scenario, and clients are subject to their own timeouts. On reconnect, clients will be routed to a healthy cluster node.
 
 ###MyISAM Tables
 The clustering plugin used in this release (Galera) does not support replication of MyISAM Tables. However, the service does not prevent the creation of MyISAM tables. When MyISAM tables are created, the tables will be created on every node (DDL statements are replicated), but data written to a node won't be replicated. If the persistent disk is lost on the node data is written to (for MyISAM tables only), data will be lost. To change a table from MyISAM to InnoDB, please follow this [guide](http://dev.mysql.com/doc/refman/5.5/en/converting-tables-to-innodb.html).
