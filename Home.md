@@ -1,7 +1,5 @@
-## Release Notes
-
 [[Release Notes]]
 
-## More Info
+[[Known Issues]]
 
-[Docs] (https://github.com/cloudfoundry/cf-mysql-release/tree/master/docs)
+[More Info] (https://github.com/cloudfoundry/cf-mysql-release/tree/master/docs)
