@@ -17,7 +17,9 @@ v16 was released on December 15th, 2014
 
 ## Upgrading from previous final releases
 
-In v16 we have renamed the HAProxy job to, simply, `proxy`. This enables us to replace HAProxy with another proxy software package in the future, without additional manual steps or impact to service. This change will require operators to follow these manual steps before deploying v16.
+In v16 we have renamed the HAProxy job to, simply, `proxy`. This enables us to replace HAProxy with another proxy software package in the future, without additional manual steps or impact to service. 
+
+This change requires operators to follow these manual steps before deploying v16. 
 
 1. Confirm what version of the release is currently deployed
 
