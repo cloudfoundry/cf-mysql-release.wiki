@@ -1,17 +1,20 @@
 v16 was released on December 15th, 2014
 
-## Highlights
-- Recommended stemcell with shellshock patch: 2719.3 (ubuntu trusty go_agent)
+## Upgrading from previous final releases
+
 - If upgrading from a previous final release, use bosh deploy --recreate to force recreation of HA proxy VMs
-- Use Xtrabackup plugin for SST to allow writes during replication
-- Plans can be configured as updateable by using the 'plan_updateable' field in the service catalog
-- Haproxy can be scaled horizontally (default number of instances: 2)
-- Fixed HAproxy compilation issue on Openstack https://github.com/cloudfoundry/cf-mysql-release/issues/34
-- Regenerating a manifest with spiff will :
-- - remove static resource pool sizes (Recommended)
-- - set plan_updateable to true unless overridden by a stub
-- - 'haproxy' job has been renamed to 'proxy'
-- - - if upgrading from an existing deployment, requires bosh rename job haproxy proxy with the only change being to the job name prior to deploying the new release
-- Mysql jdbcUrl (returned in VCAP_SERVICES on bind) format corrected
-- Upgraded release to use ruby 2.1.5
+
+## Highlights
+- Default stemcell includes shellshock patch: 2719.3 (ubuntu trusty go_agent)
+- Use Xtrabackup plugin to allow writes during SST 
+- Service supports upgrade/downgrade service plan by declaring `plan_updateable:true` in catalog
+- HAProxy can be scaled horizontally (default number of instances: 2)
+- Fixed HAProxy compilation issue on Openstack https://github.com/cloudfoundry/cf-mysql-release/issues/34
+- Fixed incorrect calculation of storage utilization for the purposes of quota enforcement when multiple apps are bound
+- Logging and monitoring of route-registration process is now independent of the broker process
+- Resource pool sizes are now dynamic by default
+- `plan_updateable: true` by default
+- `haproxy` job has been renamed to `proxy` to support replacing HAProxy with another proxy technology in the future. Manual steps are required when upgrading from a previous release; see notes above.
+- Format of jdbcUrl connection string corrected (found in VCAP_SERVICES on bind)
+- Upgraded ruby to 2.1.5
 - Quota Enforcer tolerates an unavailable Mysql database, tries to reconnect for 60 seconds before job starts to fail
