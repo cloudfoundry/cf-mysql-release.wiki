@@ -56,5 +56,3 @@ In v16 we have renamed the HAProxy job to, simply, `proxy`. This enables us to r
     ```
 1. Now follow normal steps to generate a new manifest for v16 and deploy
 
-- If upgrading from a previous final release, use bosh deploy --recreate to force recreation of HA proxy VMs
-
