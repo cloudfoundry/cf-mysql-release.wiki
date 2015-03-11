@@ -1,4 +1,4 @@
-[[Release Notes]]
+[Release Notes](/cloudfoundry/cf-mysql-release/releases)
 
 [[Known Issues]]
 
