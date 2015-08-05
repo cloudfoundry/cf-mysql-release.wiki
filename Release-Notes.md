@@ -1,1 +1,0 @@
-Release Notes are now published with [Github Releases](/cloudfoundry/cf-mysql-release/releases).
