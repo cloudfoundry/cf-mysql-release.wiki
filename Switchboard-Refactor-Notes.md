@@ -65,6 +65,7 @@ where does this live?
 -----------------------------------------------------------------------------------------------
 ## Read API consumes messages
 Emitted by the monitor
+```
 &Cluster{
 	Active: Backend{
 		Host: 
@@ -88,14 +89,18 @@ Emitted by the monitor
 		},
 	},
 }
-
+```
 Emitted by the bridge - re-emitted every time a bridge is generated
+```
 CurrentSessionCount++ (bridge generated)
 CurrentSessionCount: 0 (all severed)
 CurrentSessionCount-- (a bridge has been closed)
+```
 
 Emitted by the PATCH API
+```
 TrafficEnabled:
+```
 
 Consumed by the Read API
 listens for all 3, merges them into whatever kind of JSON it wants
