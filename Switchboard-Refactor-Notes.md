@@ -61,6 +61,7 @@ where does this live?
 - In runner/monitor, periodically poll the cluster and figure out what the active backend is,
 	- EITHER broadcast the active backend, every single time
 	  OR broadcast the active backend when it is a new active backend (PREFERRED)
+
 -----------------------------------------------------------------------------------------------
 ## Read API consumes messages
 Emitted by the monitor
