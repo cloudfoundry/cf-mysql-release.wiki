@@ -1,5 +1,5 @@
 [Release Notes](/cloudfoundry/cf-mysql-release/releases)
 
-[Known Issues](/cloudfoundry/cf-mysql-release/blob/master/docs/Known-Issues.md)
+[Known Issues](/cloudfoundry/cf-mysql-release/blob/master/docs/known-issues.md)
 
-[More Info] (https://github.com/cloudfoundry/cf-mysql-release/tree/master/docs)
+For more information, check out the [documentation](https://github.com/cloudfoundry/cf-mysql-release/tree/master/docs)
